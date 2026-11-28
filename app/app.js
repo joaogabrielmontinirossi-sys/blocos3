@@ -240,7 +240,7 @@ function vAjustes() {
       <div class="row">${Sync.drives.filter(d => d !== Sync.folder).map(d => `<button class="btn sm" data-act="syncUse" data-path="${esc(d)}">Usar ${esc(d)}</button>`).join('')}
         <button class="btn sm" data-act="syncPick">Escolher pasta…</button>${Sync.on ? `<button class="btn sm" data-act="syncOff">Desativar</button>` : ''}</div>` : ''}
     <h4>Conta Google (Windows, site e celular)</h4>
-    <p class="muted sm">${gOn ? `Conectada${Sync.g.error ? ' · ' + esc(Sync.g.error) : ''}. O arquivo blocos3-sync.json fica na pasta “Pepsi Doidão Workspace” do seu Google Drive (a cópia antiga da área privada do app fica de backup).` : 'Use o mesmo ID de cliente em todos os aparelhos para ver as mesmas construções.'}</p>
+    <p class="muted sm">${gOn ? `Conectada${Sync.g.error ? ' · ' + esc(Sync.g.error) : ''}. O arquivo blocos3-sync.json fica na área privada do app no seu Google Drive (ou na pasta “Pepsi Doidão Workspace”, se você ligou essa opção no Workspace).` : 'Use o mesmo ID de cliente em todos os aparelhos para ver as mesmas construções.'}</p>
     <label class="fld">ID do cliente OAuth<input data-s="gClient" value="${esc(s.gClient)}" placeholder="0000000000-xxxxxxxx.apps.googleusercontent.com" autocomplete="off" spellcheck="false"></label>
     <div class="row"><button class="btn pri sm" data-act="gConnect">${gOn ? 'Sincronizar agora' : s.gWas ? 'Reconectar' : 'Conectar'}</button>${gOn || s.gWas ? `<button class="btn sm" data-act="gOff">Desconectar</button>` : ''}</div>
     <details><summary>Como criar o ID do cliente (uma vez só)</summary><ol class="muted sm">

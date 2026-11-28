@@ -45,7 +45,7 @@ A lista completa está em [FUNCIONALIDADES.md](FUNCIONALIDADES.md).
 Funciona como nos outros aplicativos da família:
 
 1. **Pasta do Google Drive para computador** (só no `.exe`): grava `blocos3-sync.json` em `Meu Drive\Blocos3` a cada alteração. Se o Google Drive para computador estiver instalado, já começa ligada; em **Ajustes** dá para desativar, trocar de conta ou escolher outra pasta.
-2. **Conta Google** (`.exe`, site e celular): o mesmo arquivo fica na pasta “Pepsi Doidão Workspace” do seu Google Drive (antes ficava na área privada do aplicativo, que continua lá como cópia de segurança). Usa o mesmo "ID do cliente OAuth" dos outros aplicativos; para o `.exe`, acrescente a origem `http://localhost:47895`.
+2. **Conta Google** (`.exe`, site e celular): o mesmo arquivo fica na área privada do aplicativo no seu Google Drive. Opcional: ligando “Pasta visível no Drive” no Pepsi Doidão Workspace, ele vai para a pasta “Pepsi Doidão Workspace” (a cópia da área privada fica de backup). Usa o mesmo "ID do cliente OAuth" dos outros aplicativos; para o `.exe`, acrescente a origem `http://localhost:47895`.
 
 Alterações feitas em dois aparelhos são mescladas por registro: vale a versão mais recente de cada construção e de cada peça, e as exclusões também são propagadas. A posição da câmera de cada construção fica só no aparelho.
 
